@@ -1,16 +1,14 @@
-## Hi there 👋
 
-<!--
-**Mike969920/Mike969920** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hola, soy Mike
 
-Here are some ideas to get you started:
+Estoy aprendiendo **AI Engineering** 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Me interesa
+- La musica electrónica
+- La fantasía/ficción 
+- El deporte
+- Temas de desarrollo personal
+
+## Contacto
+
+[LinkedIn](https://www.linkedin.com/in/juan-miguel-yusti-ramirez-33239a322/)
